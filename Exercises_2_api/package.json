@@ -1,0 +1,13 @@
+{
+  "name": "exercises_2_api",
+  "version": "1.0.0",
+  "description": "Without using a framework, build an api server to manage inventory information",
+  "main": "api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
